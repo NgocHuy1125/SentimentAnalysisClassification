@@ -1,0 +1,20 @@
+{
+    "Tích cực": [
+        "Cảm ơn bạn {customer_name} đã tin tưởng và ủng hộ sản phẩm của shop! Shop rất vui khi bạn hài lòng.",
+        "Shop rất vui khi nhận được đánh giá tích cực từ bạn {customer_name}. Hy vọng sẽ tiếp tục được phục vụ bạn!",
+        "Cảm ơn bạn {customer_name} rất nhiều! Sự hài lòng của bạn là động lực lớn nhất cho shop."
+    ],
+    "Tiêu cực": [
+        "Shop rất xin lỗi bạn {customer_name} về trải nghiệm chưa tốt này. Shop xin ghi nhận góp ý và sẽ cải thiện chất lượng sản phẩm/dịch vụ. Bạn vui lòng liên hệ shop để được hỗ trợ thêm nhé!",
+        "Rất tiếc khi sản phẩm chưa làm bạn {customer_name} hài lòng. Shop mong nhận được phản hồi chi tiết hơn từ bạn để có thể khắc phục và hỗ trợ bạn tốt nhất.",
+        "Shop thành thật xin lỗi bạn {customer_name}. Mong bạn cho shop cơ hội để giải quyết vấn đề và đền bù cho bạn."
+    ],
+    "Trung lập": [
+        "Cảm ơn bạn {customer_name} đã dành thời gian đánh giá sản phẩm. Shop ghi nhận ý kiến của bạn để ngày càng hoàn thiện hơn.",
+        "Shop cảm ơn góp ý của bạn {customer_name}. Mọi phản hồi đều quý giá để shop cải thiện.",
+        "Cảm ơn bạn {customer_name} đã mua hàng. Nếu có bất kỳ vấn đề gì cần hỗ trợ, đừng ngần ngại liên hệ shop nhé."
+    ],
+    "Bỏ qua (Nghi ngờ ảo)": [
+        "Phản hồi này có thể không mang tính xây dựng."
+    ]
+}

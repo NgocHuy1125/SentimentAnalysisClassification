@@ -1,0 +1,1 @@
+# pip install streamlit pandas scikit-learn matplotlib seaborn undetected-chromedriver bs4 requests
